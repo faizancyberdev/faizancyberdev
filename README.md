@@ -2,7 +2,7 @@
 
 **Developer & Cybersecurity Learner**
 
-I build desktop tools and web interfaces with Rust, TypeScript, and React. I'm currently learning cybersecurity fundamentals alongside development.
+I build Windows desktop tools and web interfaces with Rust, TypeScript, C#, and React. I'm currently learning cybersecurity fundamentals alongside development.
 
 ## Selected work
 
@@ -14,9 +14,17 @@ Built with Tauri 2, Rust, React 19, TypeScript, Tailwind CSS 4, and Tokio. Lates
 
 [Repository](https://github.com/faizancyberdev/tiktok-bulk-downloader-studio) · [Latest release](https://github.com/faizancyberdev/tiktok-bulk-downloader-studio/releases/latest)
 
+### [Net Monitor](https://github.com/faizancyberdev/NET-MONITOR)
+
+An always-on-top Windows widget for live network speeds, per-app usage via kernel ETW, ping, themes, and a tray presence. Ships as a self-contained installer with no runtime to install.
+
+Built with C#, .NET 10, WinForms, ETW, and Inno Setup. Latest release: **v1.2.4**.
+
+[Repository](https://github.com/faizancyberdev/NET-MONITOR) · [Latest release](https://github.com/faizancyberdev/NET-MONITOR/releases/latest)
+
 ## Tools
 
-Rust · TypeScript · React · Tauri · Tailwind CSS · Vite · PowerShell · Python
+Rust · TypeScript · C# · React · Tauri · .NET · WinForms · Tailwind CSS · Vite · PowerShell · Python
 
 ## Elsewhere
 
