@@ -2,6 +2,8 @@
 
 **Developer & Cybersecurity Learner**
 
+**Portfolio:** [faizancyberdev.vercel.app](https://faizancyberdev.vercel.app)
+
 I build Windows desktop tools and web interfaces with Rust, TypeScript, C#, and React. I'm currently learning cybersecurity fundamentals alongside development.
 
 ## Selected work
